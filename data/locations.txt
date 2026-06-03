@@ -1,0 +1,6 @@
+Home Market 4
+Home School 2
+Market Hospital 5
+School Hospital 1
+Hospital College 3
+Market College 8
